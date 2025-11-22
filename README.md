@@ -1,16 +1,59 @@
-# React + Vite
+# 📄 Ellty Test Assignment — Round 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a pixel-based recreation of the provided Figma UI using **React**, following the assignment requirements. The goal was to match spacing, layout, structure, and functionality as closely as possible while keeping the code simple, clean, and modular.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
 
-## React Compiler
+- **React**
+- **CSS (no UI libraries)**
+- **JavaScript (ES Modules)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎯 Features Implemented
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Pixel-aligned layout** based on the provided Figma design  
+- **Checkbox logic:**
+  - Select / unselect individual pages  
+  - **"All pages" checkbox with indeterminate state**  
+  - Sync logic between master and individual page toggles  
+- **Interactive UI**
+  - Button hover and active states  
+  - Styled checkbox  
+- Code structured into reusable standalone components:
+  - `CheckAllRow.jsx`
+  - `PageRow.jsx`
+  - `Button.jsx`
+
+---
+
+## 🚀 Live Demo
+
+🔗 **Live preview:**  
+https://wonderful-puffpuff-24ad01.netlify.app/
+
+---
+
+## 📦 Repository
+
+🔗 **GitHub Repo:**  
+https://github.com/khushramnani/First-Test-Assignment
+
+---
+
+## ▶️ Running Locally
+
+```bash
+# Clone repo
+git clone https://github.com/khushramnani/First-Test-Assignment
+
+cd First-Test-Assignment
+
+
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
